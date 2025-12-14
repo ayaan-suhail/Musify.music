@@ -1,0 +1,274 @@
+body, html, #root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #000;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #181818;
+}
+::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 10px;
+}
+
+.navbar {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  justify-content: space-between;
+  width: 95%;
+  margin: 0 auto;
+}
+
+.nav-wrapper {
+  width: 100%;
+}
+
+.first {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.circl {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: grey;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.input {
+  width: 300px;
+  height: 40px;
+  font-size: 20px;
+  border-radius: 15px;
+  border: none;
+  padding-left: 10px;
+  background-color: #333;
+  color: white;
+}
+
+.spotify-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr 300px;
+  height: calc(100vh - 60px);
+}
+
+.left-page,
+.right-page {
+  background-color: #121212;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+.main-content {
+  background-color: #181818;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.last {
+  height: 80px;
+  background-color: black;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  z-index: 10000;
+}
+
+.lap-player {
+  width: 100%;
+  height: 70px;
+  background: #181818;
+  display: grid;
+  grid-template-columns: 260px 1fr 350px;
+  align-items: center;
+  padding: 0 20px;
+  gap: 15px;
+}
+
+.lap-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lap-cover {
+  width: 45px;
+  height: 45px;
+  border-radius: 4px;
+}
+
+.lap-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.lap-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.lap-artist {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+.lap-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+}
+
+.lap-icon {
+  cursor: pointer;
+  font-size: 18px;
+  color: white;
+}
+
+.lap-icon.play {
+  background: #1ed760;
+  padding: 7px 9px;
+  border-radius: 50%;
+  color: black;
+}
+
+.lap-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.time {
+  font-size: 12px;
+  color: #b3b3b3;
+}
+
+.lap-range {
+  flex-grow: 1;
+  height: 6px;
+  accent-color: #1ed760;
+  cursor: pointer;
+}
+
+@media (max-width: 1030px) {
+  .Lap {
+    display: none;
+  }
+}
+
+@media (min-width: 1031px) {
+  .phone {
+    display: none;
+  }
+}
+
+.phone-music-player {
+  width: 100%;
+  position: fixed;
+  bottom: 60px;
+  left: 0;
+  background: #111;
+  padding: 8px 10px;
+  box-shadow: 0 -3px 10px rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.phone-music-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.phone-cover {
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.phone-track-info {
+  color: white;
+  line-height: 1.1;
+}
+
+.phone-title {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.phone-artist {
+  font-size: 11px;
+  opacity: 0.6;
+}
+
+.phone-time-row {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  font-size: 10px;
+}
+
+.phone-range {
+  width: 100%;
+  height: 8px;
+  accent-color: white;
+}
+
+.phone-top-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+}
+
+.phone-icon {
+  font-size: 19px;
+  color: white;
+  cursor: pointer;
+}
+
+.phone-icon.play-toggle {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 60px;
+  background: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  gap: 3px;
+  font-size: 13px;
+}
